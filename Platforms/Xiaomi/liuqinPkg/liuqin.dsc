@@ -33,7 +33,7 @@
   FLASH_DEFINITION               = liuqinPkg/liuqin.fdf
   # liuqinPkg ships SimpleFbDxe: the ABL already lights 0xB8000000, and there is
   # no liuqin panel XML in the vendor binaries yet.
-  USE_CUSTOM_DISPLAY_DRIVER      = 0
+  USE_CUSTOM_DISPLAY_DRIVER      = 1
 
   #
   # 0 = SM8475

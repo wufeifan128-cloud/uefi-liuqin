@@ -186,7 +186,7 @@
 
   FILE FREEFORM = 03E9256F-E621-48D8-8576-7E3B4FCF2D41 {
     SECTION UI = "PanelSimConfig.csv"
-    SECTION RAW = Binaries/pong/RawFiles/PanelSimConfig.csv
+    SECTION RAW = Platforms/Xiaomi/liuqinPkg/RawFiles/PanelSimConfig.csv
   }
 
   FILE FREEFORM = CBE5BE96-65A6-9241-81E3-587A7F89B6FB {

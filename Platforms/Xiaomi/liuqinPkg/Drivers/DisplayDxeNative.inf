@@ -1,0 +1,12 @@
+# Wrapper for the native liuqin DisplayDxe injected at build time.
+# Vendor bytes stay outside git; only this INF (hyphenated FILE_GUID) is tracked.
+[Defines]
+  INF_VERSION = 0x0001001B
+  BASE_NAME = DisplayDxe
+  FILE_GUID = 2f023841-c706-794f-9c94-7e33b511a4e7
+  MODULE_TYPE = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries.AARCH64]
+  PE32|DisplayDxe/DisplayDxe.efi|*
+  DXE_DEPEX|DisplayDxe/DisplayDxe.depex|*

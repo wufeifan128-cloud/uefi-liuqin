@@ -64,7 +64,7 @@
   INF MdeModulePkg/Universal/Console/GraphicsConsoleDxe/GraphicsConsoleDxe.inf
 
 !if $(USE_CUSTOM_DISPLAY_DRIVER) == 1
-  INF Binaries/pong/QcomPkg/Drivers/CPRDxe/CPRDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/CPRDxe/CPRDxe.inf
 !endif
   INF Binaries/pong/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
   INF Binaries/pong/QcomPkg/Drivers/SPIDxe/SPIDxe.inf
@@ -79,25 +79,25 @@
 !endif
 
   INF Binaries/pong/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/PmicGlinkDxe/PmicGlinkDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/QcomChargerDxe/QcomChargerDxeLA.inf
-  INF Binaries/pong/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/PmicGlinkDxe/PmicGlinkDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/QcomChargerDxe/QcomChargerDxeLA.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf
   INF Binaries/pong/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
   INF Binaries/pong/QcomPkg/Drivers/LimitsDxe/LimitsDxe.inf
   INF Binaries/pong/QcomPkg/Drivers/DDRInfoDxe/DDRInfoDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/UsbfnDwc3Dxe/UsbfnDwc3Dxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/XhciPciEmulationDxe/XhciPciEmulationDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/XhciDxe/XhciDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/UsbfnDwc3Dxe/UsbfnDwc3Dxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/XhciPciEmulationDxe/XhciPciEmulationDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/XhciDxe/XhciDxe.inf
 
-  INF MdeModulePkg/Bus/Usb/UsbBusDxe/UsbBusDxe.inf
-  INF MdeModulePkg/Bus/Usb/UsbKbDxe/UsbKbDxe.inf
-  INF MdeModulePkg/Bus/Usb/UsbMassStorageDxe/UsbMassStorageDxe.inf
+# BISECT1 INF MdeModulePkg/Bus/Usb/UsbBusDxe/UsbBusDxe.inf
+# BISECT1 INF MdeModulePkg/Bus/Usb/UsbKbDxe/UsbKbDxe.inf
+# BISECT1 INF MdeModulePkg/Bus/Usb/UsbMassStorageDxe/UsbMassStorageDxe.inf
 
-  INF Binaries/pong/QcomPkg/Drivers/UsbMsdDxe/UsbMsdDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/UsbDeviceDxe/UsbDeviceDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf
-  INF Binaries/pong/QcomPkg/Drivers/UsbInitDxe/UsbInitDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/UsbMsdDxe/UsbMsdDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/UsbDeviceDxe/UsbDeviceDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf
+# BISECT1 INF Binaries/pong/QcomPkg/Drivers/UsbInitDxe/UsbInitDxe.inf
   INF Binaries/pong/QcomPkg/Drivers/RNGDxe/RngDxe.inf
   INF Binaries/pong/QcomPkg/Drivers/PILDxe/PILDxe.inf
   INF Binaries/pong/QcomPkg/Drivers/PILProxyDxe/PILProxyDxe.inf

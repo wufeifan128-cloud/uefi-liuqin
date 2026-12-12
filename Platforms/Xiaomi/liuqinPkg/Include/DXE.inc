@@ -72,7 +72,7 @@
   INF Binaries/pong/QcomPkg/Drivers/FeatureEnablerDxe/FeatureEnablerDxe.inf
 
 !if $(USE_CUSTOM_DISPLAY_DRIVER) == 1
-  INF Platforms/Xiaomi/liuqinPkg/Drivers/DisplayDxe/DisplayDxe.inf
+  INF FILE_GUID = 2f023841-c706-794f-9c94-7e33b511a4e7 Platforms/Xiaomi/liuqinPkg/Drivers/DisplayDxe/DisplayDxe.inf
   #INF QcomPkg/Drivers/DisplayReEnablerDxe/DisplayReEnablerDxe.inf
 !else
   INF SiliciumPkg/Drivers/SimpleFbDxe/SimpleFbDxe.inf

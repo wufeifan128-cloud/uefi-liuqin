@@ -188,6 +188,16 @@
     SECTION UI = "PanelSimConfig.csv"
     SECTION RAW = Binaries/pong/RawFiles/PanelSimConfig.csv
   }
+
+  FILE FREEFORM = CBE5BE96-65A6-9241-81E3-587A7F89B6FB {
+    SECTION UI = "Panel_M81_42_02_0b_dualdsi_dsc_lcd_video.xml"
+    SECTION RAW = Platforms/Xiaomi/liuqinPkg/RawFiles/Panel_M81_42_02_0b_dualdsi_dsc_lcd_video.xml
+  }
+
+  FILE FREEFORM = EB00958B-C2AA-284C-BDBB-31BCAA8A8BB0 {
+    SECTION UI = "Panel_M81_36_02_0a_dualdsi_dsc_lcd_video.xml"
+    SECTION RAW = Platforms/Xiaomi/liuqinPkg/RawFiles/Panel_M81_36_02_0a_dualdsi_dsc_lcd_video.xml
+  }
 !endif
 
   FILE FREEFORM = 21E9BDD9-6C3F-4F10-84A5-BBEC322741F1 {
